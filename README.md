@@ -1,5 +1,11 @@
 # # 🎙️ Voice Command API: Habla con tu lista de tareas
 
+## 🎥 Demo
+
+https://github.com/user-attachments/assets/65f9e3a8-dee1-47e4-ac15-722679f7358f
+
+
+
 Backend en **FastAPI** que permite gestionar una lista de tareas **solo con la voz**.
 El usuario habla, **Whisper** convierte el audio en texto, un **LLM de Groq** decide qué acción ejecutar y la API la realiza sobre una lista en memoria.
 
